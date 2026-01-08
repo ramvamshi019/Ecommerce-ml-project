@@ -1,0 +1,28 @@
+🔹 Logistic Regression Report:
+Accuracy: 0.20133333333333334
+              precision    recall  f1-score   support
+
+           1       0.21      0.15      0.17       628
+           2       0.21      0.27      0.23       584
+           3       0.20      0.06      0.09       596
+           4       0.20      0.14      0.17       599
+           5       0.20      0.40      0.26       593
+
+    accuracy                           0.20      3000
+   macro avg       0.20      0.20      0.18      3000
+weighted avg       0.20      0.20      0.18      3000
+
+
+🔸 Random Forest Report:
+Accuracy: 0.18533333333333332
+              precision    recall  f1-score   support
+
+           1       0.20      0.20      0.20       628
+           2       0.18      0.19      0.18       584
+           3       0.19      0.18      0.19       596
+           4       0.17      0.16      0.17       599
+           5       0.19      0.20      0.19       593
+
+    accuracy                           0.19      3000
+   macro avg       0.19      0.19      0.19      3000
+weighted avg       0.19      0.19      0.19      3000
